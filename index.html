@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#05091c"><meta name="description" content="Canlı TV ve BluFlix">
+<title>TV Uygulaması</title>
+<style>
+:root{color-scheme:dark;--bg:#05091c;--blue:#09a9ff;--purple:#a100ff}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#fff;background:radial-gradient(ellipse at 15% 35%,#062d69 0,transparent 42%),radial-gradient(ellipse at 88% 60%,#30005f 0,transparent 40%),linear-gradient(135deg,#030617,#080b25 55%,#030516);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:linear-gradient(145deg,transparent 40%,#006dff18 41%,transparent 55%),linear-gradient(25deg,transparent 58%,#7800ff16 59%,transparent 73%)}
+main{width:min(1180px,94vw);margin:auto;min-height:100vh;display:flex;flex-direction:column;justify-content:center;padding:38px 0 26px;position:relative}
+header{display:flex;align-items:center;justify-content:space-between;gap:20px;margin-bottom:54px}.brand{display:flex;align-items:center;gap:18px;font-size:clamp(25px,4vw,52px);font-weight:900;letter-spacing:-1.5px}.brandmark{width:58px;height:58px;border:5px solid #10baff;border-right-color:#9c35ff;border-radius:18px;display:grid;place-items:center;transform:rotate(45deg);color:#fff;font-size:28px}.brandmark span{transform:rotate(-45deg)}.brand em{font-style:normal;color:#08b8ff}.clock{text-align:right;color:#dce7ff;font-variant-numeric:tabular-nums}.clock strong{display:block;font-size:clamp(22px,3vw,36px)}.clock span{font-size:14px;color:#aab8d8}
+.tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}.tile{min-height:350px;border-radius:30px;border:2px solid transparent;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;text-decoration:none;color:white;padding:30px 20px;transition:transform .2s,box-shadow .2s;outline:none}.tile:hover,.tile:focus-visible{transform:translateY(-5px) scale(1.015)}.live{background:linear-gradient(145deg,#087de6dd,#062c70ee);border-color:#11baff;box-shadow:0 0 28px #009dff55,inset 0 0 30px #48baff22}.flix{background:linear-gradient(145deg,#7900d9dd,#26005eee);border-color:#c02bff;box-shadow:0 0 28px #a100ff55,inset 0 0 30px #d65bff22}.ico{width:100px;height:100px;margin-bottom:24px}.tile h2{font-size:clamp(30px,4vw,52px);margin:0 0 8px;font-weight:900;letter-spacing:1px}.tile p{margin:0;font-size:clamp(15px,2vw,21px);color:#e4edff}.hint{margin:45px auto 0;display:flex;align-items:center;gap:12px;color:#dce7ff;font-size:19px}.hint b{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#08aaff;color:#04132c;font-weight:900}
+footer{text-align:center;color:#8190b5;font-size:12px;margin-top:30px}
+#notice{display:none;position:fixed;inset:0;background:#000a;z-index:5;place-items:center;padding:20px}#notice.show{display:grid}.dialog{max-width:460px;width:100%;background:#101832;border:1px solid #315080;border-radius:20px;padding:26px;box-shadow:0 20px 80px #0009}.dialog h3{margin:0 0 10px}.dialog p{color:#c3cee8;line-height:1.5}.dialog button{border:0;border-radius:12px;padding:12px 20px;background:#168de8;color:#fff;font-weight:700;font-size:15px;cursor:pointer}
+@media(max-width:700px){main{padding:28px 0 20px;justify-content:flex-start}.brand{gap:12px;font-size:25px}.brandmark{width:43px;height:43px;border-width:4px;border-radius:13px}.clock span{font-size:11px}header{margin-bottom:36px}.tiles{grid-template-columns:1fr;gap:18px}.tile{min-height:245px;border-radius:24px}.ico{width:76px;height:76px;margin-bottom:12px}.tile h2{font-size:34px}.hint{margin-top:28px;font-size:16px}footer{margin-top:24px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="brand"><div class="brandmark"><span>▶</span></div><div>TV <em>UYGULAMASI</em></div></div><div class="clock"><strong id="time">--:--</strong><span id="date"> </span></div></header>
+<section class="tiles" aria-label="Uygulama bölümleri">
+<a class="tile live" href="live.html" id="liveTile"><svg class="ico" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M25 23 50 45 75 23M50 45v-8" stroke="white" stroke-width="6" stroke-linecap="round"/><rect x="12" y="39" width="76" height="51" rx="10" stroke="white" stroke-width="6"/><path d="m43 53 20 12-20 12V53Z" fill="white"/><path d="M39 94h22" stroke="white" stroke-width="5" stroke-linecap="round"/></svg><h2>CANLI TV</h2><p>Canlı yayınları izle</p></a>
+<a class="tile flix" href="https://ios.bfv1.cc.cd/ios/" id="flixTile"><svg class="ico" viewBox="0 0 100 100" fill="none" aria-hidden="true"><path d="M17 30 78 14 86 34 25 50 17 30Z" stroke="white" stroke-width="5" stroke-linejoin="round"/><path d="m31 26 12 16M53 20l12 16" stroke="white" stroke-width="7"/><path d="M20 43h66v47H20z" fill="white"/><path d="m47 54 23 13-23 13V54Z" fill="#45008b"/></svg><h2>BLUFLIX</h2><p>Film ve diziler</p></a>
+</section>
+<div class="hint"><b>i</b> İstediğiniz sekmeyi seçin</div><footer>TV Uygulaması • Web sürümü</footer>
+</main>
+<script>
+function tick(){const d=new Date();document.getElementById('time').textContent=d.toLocaleTimeString('tr-TR',{hour:'2-digit',minute:'2-digit'});document.getElementById('date').textContent=d.toLocaleDateString('tr-TR',{day:'2-digit',month:'2-digit',year:'numeric',weekday:'long'});}tick();setInterval(tick,15000);
+</script>
+</body></html>
